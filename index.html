@@ -138,6 +138,8 @@
     .games { grid-template-columns: 1fr; }
   }
 </style>
+<script>/* обложка Гладиаторов — одна из трёх случайно при каждом открытии, одна и та же в витрине и карточке */
+const GL_COVER = 'images/cover-gladiatory-' + (1 + Math.floor(Math.random() * 3)) + '.webp';</script>
 </head>
 <body>
 <main class="page">
@@ -158,7 +160,7 @@
       </div>
     </div>
     <a class="cover" href="gladiatory/" tabindex="-1">
-      <img src="images/cover-gladiatory.webp" alt="Гладиаторы: поединки на арене перед полными трибунами" width="1280" height="720">
+      <img alt="Гладиаторы: бой на арене перед полными трибунами" width="1280" height="720"><script>document.currentScript.previousElementSibling.src = GL_COVER;</script><noscript><img src="images/cover-gladiatory-1.webp" alt="Гладиаторы: бой на арене перед полными трибунами" width="1280" height="720"></noscript>
     </a>
   </section>
 
@@ -215,7 +217,7 @@
       </div>
     </a>
     <a class="game gladiatory" href="gladiatory/">
-      <img src="images/cover-gladiatory.webp" alt="Гладиаторы: поединки на арене перед полными трибунами" width="1280" height="720">
+      <img alt="Гладиаторы: бой на арене перед полными трибунами" width="1280" height="720"><script>document.currentScript.previousElementSibling.src = GL_COVER;</script><noscript><img src="images/cover-gladiatory-1.webp" alt="Гладиаторы: бой на арене перед полными трибунами" width="1280" height="720"></noscript>
       <div class="body">
         <span class="kind">Бои на арене</span>
         <div class="name"><h3>Гладиаторы</h3><span class="go">Играть →</span></div>
